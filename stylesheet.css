@@ -1,0 +1,246 @@
+@charset "utf-8";
+main, body {
+    background-color: #ffffff;
+    margin: 0px;
+    font-family: "Poppins", sans-serif;
+    padding: 0px;
+}
+
+h2{
+    color: #001f3f;
+}
+header, footer {
+    background-color: #001f3f;
+    color: #ffffff;
+    margin: 0px;
+}
+footer p{
+    display: block;
+}
+nav ul{ 
+    color: #ffffff;
+}
+nav ul li { 
+    color: #ffffff;
+    
+}
+nav ul li a:link, nav ul li a:visited{ 
+    color: #ffffff;
+    
+}
+
+nav ul {
+    list-style-type: none; /* Remove the bullets from the list items. */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Ensure links are coded to occupy all available space. */
+}
+
+nav ul li a {
+    text-decoration: none; /* Remove the underline from the link text. */
+    display: block; /* Ensure links occupy all available space. */
+    /* width: 100%; Apply a width to the links. */
+    padding: 15px 20px;
+    background-color: #001f3f; /* Add a background color to the links. */
+    color: #ecf0f1; /* Add a text color to the links. */
+    text-align: center;
+}
+
+nav ul li a:hover {
+    background-color: #34495e; /* Include a hover state that visually changes the background color. */
+    color: #ffffff;
+}
+
+/*
+    ID for the current page link
+    This styles the current page link differently, and the hover state also applies to it.
+*/
+nav ul li a:hover, #current-page {
+    background-color: #ffd700;
+    color: #ffffff;
+}
+
+/*
+    Class to style individual elements
+    This is an example of a class you could use.
+*/
+.pg-unselectable {
+    user-select: none; /* Prevents text from being selected. */
+    -webkit-user-select: none; /* For Safari */
+    -moz-user-select: none; /* For Firefox */
+    -ms-user-select: none; /* For Internet Explorer/Edge */
+}
+
+/*
+    Layout Styles
+    These are example styles to achieve a desired page layout.
+    Adapt these to your specific mockups.
+*/
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+}
+
+header {
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* width: 100%; */
+    flex-direction: row;
+}
+
+/* .content-section {
+    padding: 20px 0;
+    border-bottom: 1px dashed #ccc;
+} */
+
+p a:link, p a:visited {
+    color: #ffffff;
+    
+}
+
+header img {
+    margin: 10px;
+}
+
+/* First section child in main */
+section:nth-child(1){
+    background-color: #001f3f;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width: 100%; */
+    flex-direction: column;
+}
+
+ul{
+    margin: 0px;
+}
+h1{
+    margin: 0px;
+    width: 832px;
+    position: relative;
+    font-size: 40px;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 106px;
+}
+
+.footer-links {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+}
+
+button {
+    width: 294px;
+    position: relative;
+    font-size: 24px;
+    display: flex;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 56px;
+    background-color: #ffd700;
+}
+
+footer {
+    background-color: #04254b; /* dark blue background */
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+footer > div {
+    display: flex;
+    /* justify-content: space-between; */
+    width: 100%;
+    max-width: 1100px;
+    flex-wrap: wrap;
+}
+
+footer > div:first-child {
+    justify-content: space-between;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.newsletter {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.subscribe-to-our {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.newsletter form {
+    display: flex;
+}
+
+.newsletter input[type="email"] {
+    padding: 10px;
+    border: none;
+    outline: none;
+    width: 250px;
+    font-size: 1em;
+}
+
+.newsletter button {
+    background-color: #ffcc00; /* yellow button */
+    border: 1px solid white;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.newsletter button svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: black;
+    stroke-width: 2;
+}
+
+.footer-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.footer-links p {
+    margin: 0;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+footer p:last-child {
+    margin-top: 10px;
+}

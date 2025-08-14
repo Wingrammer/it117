@@ -6,8 +6,61 @@ main, body {
     padding: 0px;
 }
 
+/* Aligner le texte comme tu voulais 
+section p {
+    text-align: left;
+    margin: 0 0 10px 0;
+}
+
+section ul {
+    display: grid;
+    justify-content: left;
+    text-align: left;
+    margin: 0;
+    padding-left: 1.2rem; /* pour bien voir les puces 
+}*/
+
+.main-section{
+    width: 500px;
+    height: 300px;
+}
+
+.section-container img{
+
+    width: 900px;
+
+}
+
+/* Titre à gauche aussi (au cas où) */
+section p,
+section ul{
+    text-align: left;
+    margin: 0 0 10px 0;
+    padding-left: 20px;
+}
+
+/* Image à droite, simple et efficace */
+section img {
+    float: right;
+    width: min(320px, 35%); /* limite la taille et garde la lisibilité du texte */
+    height: auto;
+    margin-left: 20px; /* espace entre le texte et l’image */
+    display: block;
+}
+
+/* Assure que la section englobe bien le float */
+section::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
 h2{
     color: #001f3f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 header, footer {
     background-color: #001f3f;
@@ -25,8 +78,7 @@ nav ul li {
     
 }
 nav ul li a:link, nav ul li a:visited{ 
-    color: #ffffff;
-    
+    color: #ffffff;    
 }
 
 nav ul {
@@ -109,7 +161,7 @@ header img {
 
 /* First section child in main */
 section:nth-child(1){
-    background-color: #001f3f;
+    background: linear-gradient(to right, #0b57a6, #0b2a4b);
     color: #ffffff;
     display: flex;
     justify-content: center;
@@ -120,7 +172,13 @@ section:nth-child(1){
 
 ul{
     margin: 0px;
+
 }
+
+h3{
+    font-size: 35px;
+}
+
 h1{
     margin: 0px;
     width: 832px;
@@ -137,8 +195,7 @@ h1{
 
 .footer-links {
     display: flex;
-    align-items: center;
-    padding: 10px 0;
+    margin: 10px;
 }
 
 button {
@@ -154,6 +211,7 @@ button {
     justify-content: center;
     height: 56px;
     background-color: #ffd700;
+    border: 2px solid white;
 }
 
 footer {
@@ -163,10 +221,10 @@ footer {
     flex-direction: column;
     align-items: center;
     padding: 20px;
-    font-family: Arial, sans-serif;
+    font-family: "Poppins", sans-serif;
 }
 
-footer > div {
+footer .footer-up{
     display: flex;
     /* justify-content: space-between; */
     width: 100%;
@@ -178,7 +236,7 @@ footer > div:first-child {
     justify-content: space-between;
 }
 
-.contact {
+.contact { 
     display: flex;
     flex-direction: column;
     gap: 5px;
@@ -200,18 +258,42 @@ footer > div:first-child {
 }
 
 .newsletter input[type="email"] {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 10px;
     border: none;
     outline: none;
-    width: 250px;
+    width: 300px;
+    height: 50px;
     font-size: 1em;
 }
 
+
+
+.newsletter-input{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 300px;
+
+}
+
+.newsletter-input input{
+    height: 90px;
+    width: 300px;
+}
 .newsletter button {
-    background-color: #ffcc00; /* yellow button */
+
+    background-color: #ffd700; /* yellow button */
     border: 1px solid white;
     padding: 0 15px;
     cursor: pointer;
+    width: 80px;
+    height: 70px;
+    margin: 10px;
 }
 
 .newsletter button svg {
@@ -222,10 +304,22 @@ footer > div:first-child {
     stroke-width: 2;
 }
 
+.newsletter img{
+    width: 1500px;
+    height: 1500px;
+    margin: 20px;
+}
+
 .footer-links {
     display: flex;
+    justify-content: flex-start; /* aligne les enfants à gauche */
     gap: 10px;
-    margin-top: 20px;
+    margin-top: 10px;
+    padding: 190px 20px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    padding: 50px;
+ /* limite la largeur au contenu */
 }
 
 .footer-links p {
@@ -235,6 +329,7 @@ footer > div:first-child {
 .footer-links a {
     color: white;
     text-decoration: none;
+
 }
 
 .footer-links a:hover {
@@ -243,4 +338,233 @@ footer > div:first-child {
 
 footer p:last-child {
     margin-top: 10px;
+}
+
+
+.about-container{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 400ms;
+
+}
+
+.about-container p{ /*mettre le texte a gauche bien center dans la div*/
+    font-family: "Poppins", sans-serif;
+    font-size: 30px;
+    text-align: left;
+}
+
+.about-container img{
+    margin-bottom: 10px;
+    margin-right: 12px; 
+    width: 500px;
+    height:350px;
+}
+.formulaire {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.formulaire input{
+    width: 390px;
+    height: 50px;
+    font-size: 16px;
+    border: none;
+    background-color: #EEF6FF;
+    margin: 10px;
+    text-align: center;
+}
+
+.formulaire button{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    border: 2px solid white;
+    font-size: 15px;
+    width: 100px;
+    height: 50px;
+    margin-left: 160px;
+
+}
+
+.date-heure input{
+
+    width: 180px;
+    height: 40px;
+
+}
+
+.date-heure {
+    display: flex;
+
+    gap: 10px; /* espace entre les champs */
+}
+
+#booking-button{
+    border: none;
+    width: 90px;
+    font-size: 24px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: bold;
+    color: #fff;
+    text-align: center;
+    height: 56px;
+    background-color: #ffd700;
+    margin-top: 50px;
+    margin-left: 50px;
+}
+.newsletter-input input{
+    background-color: white;
+    width: 300px;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+
+}
+
+.contact-input input{
+    margin: 20px;
+}
+.contact-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.contact-info input{
+    width: 300px;
+    height: 40px;
+    font-size: 16px;
+    border: none;
+    background-color: #EEF6FF;
+
+}
+.contact-info button{
+    width: 80px;
+    height: 40px;
+    border: 1px solid white;
+    margin: 20px;
+    font-size: 15px;
+
+}
+.contact-message{
+    margin: 10px;
+    padding: 20px;
+    max-height: 500px;
+
+}
+
+.contact-message input{
+    height: 200px;
+    width: 400px;
+    
+}
+
+.service-section{
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 20px;
+}
+.container-mother{
+    width: 800px;
+    height: 300px;
+    box-shadow: 0 20px 50px rgb(133, 175, 238);
+    margin: 50px;
+    transition: 400ms  ;
+}
+.container-mother:hover{
+    filter: grayscale(3);
+    transform: scale(1.03);
+}
+.container-mother img{
+    margin: 10px 20px;
+    align-items: center;
+    font-size: smaller;
+
+}
+.container-mother p{
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+    
+}
+
+.container-mother h3{
+    text-align: center;
+    font-size: 30px;
+}
+
+span{
+    color: rgb(228, 206, 6);
+}
+
+.container-child{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 500px;
+    height: 150px;
+
+}
+.container-home{
+
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin: 20px;
+    width: 1300px;
+    height: 200px;
+}
+.container-home img{
+    width: 400px;
+    height: 300px;
+    margin: 20px;
+}
+
+
+
+table {
+  margin-left:600px ;
+  width: 500px; 
+  border: none;
+  text-align: l;/* Table prend toute la largeur disponible */
+}
+
+th, td {
+  border: none; /* Bordure de 1px, couleur gris clair */
+  padding: 10px; 
+  width: 150px;
+font-family: "Poppins", sans-serif;
+font-size: 20px;
+    font-weight: bold;
+
+}
+
+
+th {
+  text-align: left;
+    width: 1500px;
+font-family: "Poppins", sans-serif;
+font-size: 20px; /* Aligner le texte à gauche dans les en-têtes */
+}
+
+.lien{
+    margin-right: 1000px;
+    text-align: left;
+}
+.contact div{
+
+    margin-top: -30px;
+    margin: 10px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+
 }
